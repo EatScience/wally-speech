@@ -1,0 +1,73 @@
+{
+  "description": "WallyTS 与纪录片译制共享的高频专有名词纠偏词典（左为标准词，右为常见音译误识别变体）",
+  "terms": {
+    "Claude Code": [
+      "Cloud Code",
+      "cloud code",
+      "claw code",
+      "克拉克"
+    ],
+    "Claude": [
+      "cloud",
+      "Cloud",
+      "claw",
+      "Claw",
+      "clo ud"
+    ],
+    "Codex": [
+      "code x",
+      "codex"
+    ],
+    "ChatGPT": [
+      "拆GPT",
+      "拆G",
+      "XGPT",
+      "XGPC",
+      "chat gpt"
+    ],
+    "Final Cut": [
+      "final cash",
+      "fashion cash",
+      "FinalCast",
+      "final cut"
+    ],
+    "Premiere": [
+      "perme",
+      "Permi",
+      "Premium",
+      "pro m",
+      "prime",
+      "prome"
+    ],
+    "Adobe 全家桶": [
+      "adobe的全家桶",
+      "dobe的全家桶",
+      "Adobe的全家统"
+    ],
+    "Seedance": [
+      "c档是",
+      "C档是"
+    ],
+    "巨量算数": [
+      "质量算数",
+      "总量算数"
+    ],
+    "投流": [
+      "头牛",
+      "头流"
+    ],
+    "旧改翻新": [
+      "九百番心里",
+      "九百翻新"
+    ],
+    "BaoCut": [
+      "baocut",
+      "宝剪"
+    ],
+    "WallyTS": [
+      "wallyts",
+      "BudbyTS",
+      "budbyts"
+    ]
+  }
+}

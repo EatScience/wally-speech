@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+ROOT_DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+export PYTHONPATH="$ROOT_DIR/src${PYTHONPATH:+:$PYTHONPATH}"
+export MPLCONFIGDIR="${MPLCONFIGDIR:-/tmp/wally-speech-mpl}"
+exec "$ROOT_DIR/.venv/bin/python" -m wally_speech "$@"
